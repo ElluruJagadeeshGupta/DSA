@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0012-integer-to-roman) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0231-power-of-two) |
