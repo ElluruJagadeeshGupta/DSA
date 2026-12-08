@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0043-multiply-strings) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0258-add-digits) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0043-multiply-strings) |
 | [0242-valid-anagram](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0389-find-the-difference) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0844-backspace-string-compare) |
