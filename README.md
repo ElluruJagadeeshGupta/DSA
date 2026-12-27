@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0283-move-zeroes) |
 | [0500-keyboard-row](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0500-keyboard-row) |
+| [0622-design-circular-queue](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0704-binary-search) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1267-count-servers-that-communicate](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/1267-count-servers-that-communicate) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0341-flatten-nested-list-iterator](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0341-flatten-nested-list-iterator) |
+| [0622-design-circular-queue](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0341-flatten-nested-list-iterator](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0341-flatten-nested-list-iterator) |
+| [0622-design-circular-queue](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0622-design-circular-queue) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0002-add-two-numbers) |
+| [0622-design-circular-queue](https://github.com/ElluruJagadeeshGupta/DSA/tree/master/0622-design-circular-queue) |
 ## Number Theory
 |  |
 | ------- |
